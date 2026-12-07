@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "744000354839",
+    "project_id": "marshee-demo",
+    "storage_bucket": "marshee-demo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:744000354839:android:bbd92b3e3d2aae8cb93a52",
+        "android_client_info": {
+          "package_name": "com.example.remoteward"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "744000354839-h4psrvqr0kqmqclumtprgb47fninrfu4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACxiCxQ-aMrggiqgJDqhbs4H9FwddWoT4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "744000354839-h4psrvqr0kqmqclumtprgb47fninrfu4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "744000354839-eakq1801brsf6d1r525ubvpgrtb6udu9.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.theggoodgametheory"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
